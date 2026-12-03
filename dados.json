@@ -156,6 +156,30 @@
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=1"
   },
   {
+    "category": "Aritmética, Razão/Proporção e Raciocínio Lógico",
+    "year": 2027,
+    "number": 2,
+    "title": "Divisão do pagamento entre duas empresas de engenharia",
+    "role": "Conteúdo principal",
+    "topics": "Divisão diretamente proporcional, Razão e proporção",
+    "page": 4,
+    "url": "provas/uerj-2027.pdf#page=4",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
+    "category": "Aritmética, Razão/Proporção e Raciocínio Lógico",
+    "year": 2027,
+    "number": 3,
+    "title": "Vazão recebida pela cuia central da quinta linha do chafariz",
+    "role": "Conteúdo principal",
+    "topics": "Operações com frações, Identificação de padrões, Triângulo de Pascal",
+    "page": 5,
+    "url": "provas/uerj-2027.pdf#page=5",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
     "category": "Funções e Inequações (Afim, Quadrática, Exponencial, Logarítmica)",
     "year": 2012,
     "number": 4,
@@ -346,6 +370,18 @@
     "url": "provas/uerj-2026.pdf#page=9",
     "answerPage": 2,
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=2"
+  },
+  {
+    "category": "Funções e Inequações (Afim, Quadrática, Exponencial, Logarítmica)",
+    "year": 2027,
+    "number": 6,
+    "title": "Valor total cobrado pelo uso da reserva de água em dois meses",
+    "role": "Conteúdo principal",
+    "topics": "Função definida por partes, Função afim, Função constante, Interpretação de gráficos",
+    "page": 8,
+    "url": "provas/uerj-2027.pdf#page=8",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
   },
   {
     "category": "Geometria Plana",
@@ -540,6 +576,30 @@
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=1"
   },
   {
+    "category": "Geometria Plana",
+    "year": 2027,
+    "number": 4,
+    "title": "Área do quadrilátero formado pelos centros de quatro quadrados",
+    "role": "Conteúdo principal",
+    "topics": "Áreas de quadriláteros, Losango, Diagonais, Centros de quadrados",
+    "page": 6,
+    "url": "provas/uerj-2027.pdf#page=6",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
+    "category": "Geometria Plana",
+    "year": 2027,
+    "number": 7,
+    "title": "Cosseno do ângulo entre dois segmentos de um retângulo",
+    "role": "Conteúdo secundário (questão com múltiplos conteúdos)",
+    "topics": "Lei dos cossenos, Teorema de Pitágoras, Triângulo retângulo",
+    "page": 9,
+    "url": "provas/uerj-2027.pdf#page=9",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
     "category": "Geometria Espacial",
     "year": 2012,
     "number": 7,
@@ -696,6 +756,18 @@
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=2"
   },
   {
+    "category": "Geometria Espacial",
+    "year": 2027,
+    "number": 8,
+    "title": "Volume de um tronco de cone em função de x",
+    "role": "Conteúdo principal",
+    "topics": "Volume do cone e do tronco de cone, Semelhança de cones, Expressão algébrica do volume",
+    "page": 10,
+    "url": "provas/uerj-2027.pdf#page=10",
+    "answerPage": 2,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=2"
+  },
+  {
     "category": "Geometria Analítica",
     "year": 2012,
     "number": 10,
@@ -828,6 +900,18 @@
     "answerUrl": "gabaritos/uerj-2020-gabarito.pdf#page=2"
   },
   {
+    "category": "Geometria Analítica",
+    "year": 2027,
+    "number": 10,
+    "title": "Centro e raio da circunferência e determinação da reta tangente",
+    "role": "Conteúdo principal",
+    "topics": "Equação da circunferência, Equação da reta, Tangência, Distância de ponto a reta, Discriminante",
+    "page": 12,
+    "url": "provas/uerj-2027.pdf#page=12",
+    "answerPage": 2,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=2"
+  },
+  {
     "category": "Estatística Descritiva",
     "year": 2012,
     "number": 2,
@@ -934,6 +1018,18 @@
     "url": "provas/uerj-2026.pdf#page=3",
     "answerPage": 1,
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=1"
+  },
+  {
+    "category": "Estatística Descritiva",
+    "year": 2027,
+    "number": 1,
+    "title": "Número de apostadores que comprometeram a própria renda",
+    "role": "Conteúdo secundário (questão com múltiplos conteúdos)",
+    "topics": "Cálculo percentual, Porcentagem, Leitura de gráfico de barras",
+    "page": 3,
+    "url": "provas/uerj-2027.pdf#page=3",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
   },
   {
     "category": "Probabilidade",
@@ -1116,6 +1212,18 @@
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=2"
   },
   {
+    "category": "Análise Combinatória",
+    "year": 2027,
+    "number": 5,
+    "title": "Número de pulseiras diferentes com duas miçangas amarelas",
+    "role": "Conteúdo principal",
+    "topics": "Permutação circular com elementos repetidos, Simetria, Contagem de configurações",
+    "page": 7,
+    "url": "provas/uerj-2027.pdf#page=7",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
     "category": "Sequências Numéricas, PA e PG",
     "year": 2013,
     "number": 4,
@@ -1200,6 +1308,18 @@
     "answerUrl": "gabaritos/uerj-2025-gabarito.pdf#page=2"
   },
   {
+    "category": "Sequências Numéricas, PA e PG",
+    "year": 2027,
+    "number": 3,
+    "title": "Vazão recebida pela cuia central da quinta linha do chafariz",
+    "role": "Conteúdo secundário (questão com múltiplos conteúdos)",
+    "topics": "Operações com frações, Identificação de padrões, Triângulo de Pascal",
+    "page": 5,
+    "url": "provas/uerj-2027.pdf#page=5",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
     "category": "Porcentagem e Variação Percentual",
     "year": 2012,
     "number": 1,
@@ -1272,6 +1392,18 @@
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=1"
   },
   {
+    "category": "Porcentagem e Variação Percentual",
+    "year": 2027,
+    "number": 1,
+    "title": "Número de apostadores que comprometeram a própria renda",
+    "role": "Conteúdo principal",
+    "topics": "Cálculo percentual, Porcentagem, Leitura de gráfico de barras",
+    "page": 3,
+    "url": "provas/uerj-2027.pdf#page=3",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
+  },
+  {
     "category": "Trigonometria",
     "year": 2016,
     "number": 10,
@@ -1342,6 +1474,18 @@
     "url": "provas/uerj-2026.pdf#page=7",
     "answerPage": 1,
     "answerUrl": "gabaritos/uerj-2026-gabarito.pdf#page=1"
+  },
+  {
+    "category": "Trigonometria",
+    "year": 2027,
+    "number": 7,
+    "title": "Cosseno do ângulo entre dois segmentos de um retângulo",
+    "role": "Conteúdo principal",
+    "topics": "Lei dos cossenos, Teorema de Pitágoras, Triângulo retângulo",
+    "page": 9,
+    "url": "provas/uerj-2027.pdf#page=9",
+    "answerPage": 1,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=1"
   },
   {
     "category": "Polinômios e Equações Polinomiais",
@@ -1486,6 +1630,18 @@
     "url": "provas/uerj-2025.pdf#page=6",
     "answerPage": 1,
     "answerUrl": "gabaritos/uerj-2025-gabarito.pdf#page=1"
+  },
+  {
+    "category": "Matrizes, Determinantes e Sistemas Lineares",
+    "year": 2027,
+    "number": 9,
+    "title": "Sistema linear e menor quantidade de embalagens de café de torra escura",
+    "role": "Conteúdo principal",
+    "topics": "Modelagem por sistema linear, Sistema indeterminado, Soluções inteiras positivas, Inequações",
+    "page": 11,
+    "url": "provas/uerj-2027.pdf#page=11",
+    "answerPage": 2,
+    "answerUrl": "gabaritos/uerj-2027-gabarito.pdf#page=2"
   },
   {
     "category": "Matemática Financeira",
